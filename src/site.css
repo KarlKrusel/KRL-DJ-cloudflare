@@ -1053,6 +1053,56 @@
   display: none;
 }
 
+/* ---------- /resume page ---------- */
+.resume-page {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  align-items: start;
+  gap: 64px;
+  padding-top: 148px;
+  padding-bottom: 96px;
+}
+.resume-intro {
+  position: sticky;
+  top: 132px;
+}
+.resume-intro .body-copy {
+  max-width: 440px;
+  margin-top: 24px;
+}
+.resume-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 32px;
+}
+.resume-meta {
+  color: var(--muted-foreground);
+  margin-top: 16px;
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.resume-back {
+  margin-top: 40px;
+}
+.resume-preview {
+  display: block;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  overflow: hidden;
+  background: #fff;
+  transition: border-color 0.2s;
+}
+.resume-preview:hover {
+  border-color: var(--primary);
+}
+.resume-preview img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 /* ---------- scroll reveal ---------- */
 .reveal {
   opacity: 0;
@@ -1351,5 +1401,21 @@
   }
   .photo-open img {
     transition: none;
+  }
+}
+
+/* /resume: stack on tablets and phones, preview under the buttons */
+@media (width <= 900px) {
+  .resume-page {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    padding-top: 112px;
+    padding-bottom: 64px;
+  }
+  .resume-intro {
+    position: static;
+  }
+  .resume-actions a {
+    flex: 1 1 200px;
   }
 }

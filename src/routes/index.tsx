@@ -7,6 +7,7 @@ import {
   ArrowDown,
   ChevronLeft,
   ChevronRight,
+  FileText,
   Headphones,
   Instagram,
   Mail,
@@ -1151,6 +1152,9 @@ function Contact() {
           <a href={IG} target="_blank" rel="noreferrer">
             <Instagram className="w-4 h-4 text-primary" /> @{IG_HANDLE} <ArrowUpRight className="w-3 h-3" />
           </a>
+          <a href="/resume">
+            <FileText className="w-4 h-4 text-primary" /> DJ resume (PDF) <ArrowUpRight className="w-3 h-3" />
+          </a>
         </div>
       </div>
       <BookingForm />
@@ -1176,6 +1180,7 @@ function Footer() {
                   {label}
                 </a>
               ))}
+              <a href="/resume">Resume</a>
             </nav>
             <div className="footer-contact">
               <a href={IG} target="_blank" rel="noreferrer">
